@@ -10,8 +10,8 @@
 		"check:watch": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json --watch"
 	},
 	"devDependencies": {
-		"@sveltejs/adapter-auto": "^2.0.0",
-		"@sveltejs/kit": "^1.20.4",
+		"@sveltejs/adapter-auto": "^7.0.1",
+		"@sveltejs/kit": "^2.67.0",
 		"@types/base64-url": "^2.2.0",
 		"@types/qs": "^6.9.7",
 		"@types/tough-cookie": "^4.0.2",
@@ -30,7 +30,7 @@
 	"dependencies": {
 		"@sniptt/monads": "^0.5.10",
 		"axios": "^1.4.0",
-		"axios-cookiejar-support": "^4.0.7",
+		"axios-cookiejar-support": "^7.0.0",
 		"base64-url": "^2.3.3",
 		"dotenv": "^16.3.1",
 		"qs": "^6.11.2",
